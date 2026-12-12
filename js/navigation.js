@@ -10,6 +10,7 @@ export function navigation(){
             playMove(col);
             render();
         }
+        
 
         if (event.target.id === "restart-btn") {
             resetGame();
